@@ -16,23 +16,23 @@ Understood the importance of Git for version control — similar to how MS Word 
 
 Learned basic Git operations:
 
-Add changes to staging
+~Add changes to staging
 
-Commit (save) changes
+~Commit (save) changes
 
-Push changes to the remote repository
+~Push changes to the remote repository
 
-Fetch updates from others
+~Fetch updates from others
 
 Remote repositories are important for:
 
-Backup
+~Backup
 
-Cost-effective storage
+~Cost-effective storage
 
-Collaboration with others
+~Collaboration with others
 
-Sharing work publicly or keeping it private if needed.
+~Sharing work publicly or keeping it private if needed.
 
 Important Note:
 Passwords should never be uploaded to GitHub! Even though Git helps manage files, it cannot always protect sensitive information.
