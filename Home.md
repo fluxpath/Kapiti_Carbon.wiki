@@ -1,4 +1,5 @@
 Welcome to the Kapiti_Carbon wiki!
+
 Day 1: Sunday, 27th April 2025
 The Python Workshop Training (sponsored by KADI)
 
